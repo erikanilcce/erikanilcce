@@ -43,7 +43,7 @@ Site para empresa de engenharia, com apresentação dos serviços e contato.
 
 ## 📜 Cursos e certificações
 
-- Processos Gerenciais — UNIASSELVI (em andamento)
+- Análise e Desenvolvimento de Sistemas - UNIASSELVI (em andamento)
 
 
 ---
