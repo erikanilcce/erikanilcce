@@ -44,7 +44,7 @@ Site para empresa de engenharia, com apresentação dos serviços e contato.
 ## 📜 Cursos e certificações
 
 - Processos Gerenciais — UNIASSELVI (em andamento)
-- *(adicione aqui seus cursos de programação com nome e instituição)*
+
 
 ---
 
