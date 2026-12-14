@@ -2,10 +2,10 @@
 
 ### Desenvolvedora Front-End Jr
 
-Desenvolvo sites e portfólios responsivos com HTML, CSS e JavaScript. Venho da área administrativa, então gosto de criar páginas organizadas, claras e fáceis de usar. Atualmente estudo Python para ampliar minhas habilidades.
+Desenvolvo sites e portfólios responsivos com HTML, CSS e JavaScript. Venho da área administrativa, então gosto de criar páginas organizadas, claras e fáceis de usar. 
 
 - 📍 Horizonte, Ceará, Brasil
-- 🎓 Cursando Análise e Desenvolvimento em Sistemas (UNIASSELVI)
+- 🎓 Cursando Análise e Desenvolvimento de Sistemas (UNIASSELVI)
 - 💻 Estudando: JavaScript, Python e boas práticas de Front-End
 - 🎯 Objetivo: atuar como desenvolvedora Front-End e crescer na área de tecnologia
 - 📫 Contato: [erikanilcce@gmail.com](mailto:erikanilcce@gmail.com) | [LinkedIn](https://www.linkedin.com/in/erikanilcce)
